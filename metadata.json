@@ -1,0 +1,6 @@
+{
+  "name": "DocCare — Telehealth & Online Pharmacy",
+  "description": "Book video consultations with board-certified doctors, schedule clinic visits, and shop essential pharmacy wellness products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
